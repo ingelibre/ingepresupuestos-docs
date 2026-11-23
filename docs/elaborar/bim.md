@@ -30,7 +30,7 @@ Las partidas se crean **sin precios**, con cada elemento vinculado a la suya.
 
 ## La ventana «Modelo BIM»
 
-Dentro de un proyecto: **Archivo → Modelo BIM…**, o clic derecho sobre una partida → **Modelo BIM…**
+Dentro de un proyecto: **BIM → Modelo BIM y vínculos…**, o clic derecho sobre una partida → **Modelo BIM…**
 
 A la izquierda están los elementos del modelo; a la derecha, las partidas y sus vínculos. Un proyecto puede tener varios modelos: **Agregar modelo…** acepta un `.ifc` o un metrado de IngeTrazo en `.json`.
 
@@ -56,7 +56,7 @@ Otras opciones de la ventana:
 
 ## Actualizar el modelo
 
-1. **Archivo → Modelo BIM… → Actualizar desde archivo…** y elige la versión nueva.
+1. **BIM → Modelo BIM y vínculos… → Actualizar desde archivo…** y elige la versión nueva.
 2. Revisa la comparación: **metrados que cambian** (antes y después), **elementos nuevos**, **cambiados** y **borrados**.
 3. Marca lo que quieras y pulsa **Aplicar lo marcado**.
 
@@ -89,7 +89,7 @@ La primera vez prepara la geometría y puede tardar; después abre desde una cop
 
 Con IngeTrazo abierto y su puente encendido (pestaña **IA** → **Iniciar** en *Puente de IA (MCP)*):
 
-- **Archivo → Traer de IngeTrazo abierto…** lee el metrado del modelo y abre la ventana Modelo BIM. Si ese modelo ya está en el proyecto, muestra la comparación.
+- **BIM → Traer de IngeTrazo abierto…** lee el metrado del modelo y abre la ventana Modelo BIM. Si ese modelo ya está en el proyecto, muestra la comparación.
 - **Mostrar en IngeTrazo** (en la ventana Modelo BIM) señala allí los elementos elegidos o los de la partida.
 
 No interviene ninguna IA. Necesita una versión de IngeTrazo que entregue el metrado por su puente. Para ver en 3D un modelo traído así, el programa pide su archivo IFC.
