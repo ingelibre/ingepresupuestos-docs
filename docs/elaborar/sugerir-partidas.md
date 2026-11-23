@@ -20,6 +20,9 @@ La IA **arma la estructura** —los capítulos, las sub-partidas y su orden, seg
 !!! note "La IA propone; tú decides"
     La sugerencia es un **punto de partida**, no una verdad absoluta. Revisa siempre las partidas, cantidades y precios antes de darlos por buenos.
 
+!!! note "Si la respuesta llega incompleta"
+    Cuando el modelo corta su respuesta, se aprovechan las partidas recibidas y el programa avisa para que revises si falta algún capítulo. Si un modelo gasta todo el espacio en razonar, elige otro sin razonamiento en **Configuración → Inteligencia artificial**.
+
 !!! tip "¿Sin conexión?"
     Las **plantillas locales** no necesitan internet ni clave de IA. Para la sugerencia con IA sí hace falta una clave configurada (ver **[Tuxia](../tuxia.md)**).
 

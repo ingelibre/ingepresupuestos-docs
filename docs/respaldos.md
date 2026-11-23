@@ -26,7 +26,7 @@ Las copias son **atómicas** (no se corrompen aunque cierres a medias).
 
 ## Mover o compartir un proyecto
 
-Para llevar un proyecto a otra PC o compartirlo con un colega, **exporta a `.db`** (Exportar → Base de datos) y la otra persona lo **importa**. Ver [Importar desde `.db`](importar/excel-otros.md#base-de-datos-de-ingepresupuestos-db).
+Para llevar un proyecto a otra PC o compartirlo con un colega, **exporta a `.db`** (**Archivo → Exportar (.db)…**) y la otra persona lo **importa**. Ver [Importar desde `.db`](importar/excel-otros.md#base-de-datos-de-ingepresupuestos-db).
 
 !!! warning "Haz tu propia copia también"
     Las copias automáticas viven en tu mismo equipo. Para estar tranquilo ante un fallo de disco, guarda de vez en cuando una copia del `.db` en una nube o disco externo.

@@ -20,9 +20,9 @@ A partir del presupuesto, IngePresupuestos arma la **programación de la obra**:
 
     El avance acumulado en el tiempo.
 
--   :material-microsoft: **[Exportar a MS Project](ms-project.md)**
+-   :material-microsoft: **[MS Project](ms-project.md)**
 
-    Lleva el Gantt a Project, ProjectLibre u OpenProj.
+    Lleva el Gantt a Project, ProjectLibre u OpenProj, y trae los cambios de vuelta.
 
 </div>
 

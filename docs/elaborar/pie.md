@@ -37,6 +37,15 @@ Cada rubro puede llevarse de dos formas, con el selector **Con detalle / Monto m
 
 En ambos casos, el **total del rubro** se muestra arriba, junto al selector, para verlo sin bajar al pie.
 
+## Monto fijo a la vista
+
+En **Agregar línea**, el botón **Monto fijo** crea una línea con un importe que se escribe directamente en la lista del pie. Las líneas que llevas en modo **Monto manual** también se editan ahí.
+
+## Nombre del total y subtotales destacados
+
+- En **Nombre del total final** escribe cómo se llama el total en tu proyecto, por ejemplo «Costo de inversión». Vacío, se usa *PRESUPUESTO TOTAL*. El nombre sale en la vista y en los reportes.
+- La estrella **☆ / ★** de un **Separador** lo destaca como total en la vista y en los reportes.
+
 ## Plantillas precargadas
 
 Para no empezar de cero, IngePresupuestos trae **plantillas** de gastos generales, supervisión, expediente y liquidación. Úsalas con el botón **Cargar plantilla** y ajusta los montos a tu proyecto.

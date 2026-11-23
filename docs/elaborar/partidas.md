@@ -25,6 +25,23 @@ No tienes que escribir los códigos. IngePresupuestos numera las filas automáti
 
 Si **reordenas** partidas (arrastrándolas) o cambias su nivel, la numeración se recalcula sola.
 
+!!! note "Más de 99 partidas en un mismo título"
+    Los códigos de ese grupo pasan a tres dígitos (`01.001`, `01.002`…) para que ordenen bien en los reportes.
+
+## Partidas por revisar
+
+Si el **precio unitario** de una partida sale en **rojo**, pasa el puntero por encima para ver el motivo:
+
+| Motivo | Qué significa |
+|--------|---------------|
+| Precio de relleno 1.00 | El precio unitario quedó en 1.00, un valor de relleno. |
+| Sin precio | El precio unitario es cero. |
+| Sin análisis de costos (ACU) | El precio no sale de sus insumos. |
+
+Antes de **imprimir o exportar** un reporte con precios, el programa avisa si hay partidas con precio 1.00 o sin precio, y puedes continuar o volver a revisar. Las que tienen precio pero no ACU solo se marcan.
+
+El aviso se apaga con **No volver a avisar** o en **Configuración → Decimales**.
+
 ## Acciones comunes
 
 | Quiero… | Cómo |

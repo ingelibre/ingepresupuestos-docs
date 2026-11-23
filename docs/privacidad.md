@@ -1,6 +1,6 @@
 # Política de privacidad
 
-**Última actualización:** 15 de junio de 2026
+**Última actualización:** 23 de noviembre de 2026
 
 Esta política explica qué información trata **IngePresupuestos** (la "aplicación") y cómo se maneja. Resumen en una línea: **tus presupuestos y datos se guardan en tu propia computadora; la aplicación no tiene publicidad, no te rastrea y no vende tus datos.**
 
@@ -32,6 +32,7 @@ La aplicación funciona **sin conexión** para lo esencial. Solo se conecta a in
 | Función | A dónde se conecta | Qué se envía |
 |---------|--------------------|--------------|
 | **Asistente de IA (Tuxia)** — *opcional* | Al proveedor que tú elijas y configures con **tu propia clave**: Anthropic, Groq, OpenAI, Google (Gemini), OpenRouter, o un modelo local (Ollama). | El texto de tu consulta y el contexto de la partida/proyecto que envías a ese proveedor. Solo cuando usas la función. |
+| **Conexión con IA (MCP)** — *opcional, apagada por defecto* | La aplicación solo escucha en tu propio equipo. Lo que lee tu asistente viaja al proveedor de IA que uses. | Los datos de los proyectos que el asistente consulta. Solo si la enciendes. |
 | **Buscar actualizaciones** | `downloads.ingepresupuestos.com` | Una petición para leer la última versión publicada. *(Desactivado en la versión de la Microsoft Store: ahí las actualizaciones las gestiona la Store.)* |
 | **Índices de inflación (INEI)** | `inei.gob.pe` (datos públicos) | Una petición para descargar índices oficiales. |
 | **Mapa de ubicación** — *opcional* | Servidores de mapas (OpenStreetMap / Esri) | Las coordenadas del área que visualizas, para descargar los mosaicos del mapa. |

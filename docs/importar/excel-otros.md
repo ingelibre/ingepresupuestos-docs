@@ -32,11 +32,13 @@ Si tienes una lista de precios propia (materiales, mano de obra, equipos, o un t
 
 ## BIM — modelos IFC (`.ifc`)
 
-Puedes importar cantidades desde un modelo **IFC** (de Revit, ArchiCAD, Tekla, etc.) para generar partidas a partir de los elementos del modelo.
+Puedes importar cantidades desde un modelo **IFC** (de Revit, ArchiCAD, Tekla, etc.) para generar partidas, con cada elemento vinculado a la suya. El modelo se puede **actualizar** después.
 
-1. **Importar → IFC**.
+1. **Importar**, programa **BIM / IFC**, formato **IFC (.ifc)**.
 2. Selecciona el archivo `.ifc`.
-3. Revisa los elementos y cantidades detectados y confirma.
+3. Revisa los elementos y cantidades, elige el **Destino** y pulsa **Crear partidas**.
+
+La guía completa está en **[Modelo BIM](../elaborar/bim.md)**.
 
 ## Base de datos de IngePresupuestos (`.db`)
 
@@ -45,7 +47,7 @@ Para **mover un proyecto entre computadoras** o compartirlo con un colega que ta
 === "Exportar"
 
     1. Abre el proyecto.
-    2. **Exportar → Base de datos (`.db`)**.
+    2. **Archivo → Exportar (.db)…**.
     3. Guarda el archivo y compártelo.
 
 === "Importar"

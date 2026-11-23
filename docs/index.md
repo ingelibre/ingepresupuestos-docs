@@ -23,7 +23,7 @@ Aquí encontrarás, paso a paso y con capturas, cómo sacarle el máximo provech
 
     ---
 
-    Trae tus presupuestos en `.prs`, `.sqlite`, `.bak` o Excel, modelos IFC o una base `.db`, y tus precios de insumos desde Excel.
+    Trae tus presupuestos en `.prs`, `.sqlite`, `.bak` o Excel, [modelos IFC](elaborar/bim.md) o una base `.db`, y tus precios de insumos desde Excel.
 
     [:octicons-arrow-right-24: Ver importadores](importar/index.md)
 
@@ -31,7 +31,7 @@ Aquí encontrarás, paso a paso y con capturas, cómo sacarle el máximo provech
 
     ---
 
-    Partidas (con IA), análisis de costos unitarios, insumos, metrados y pie de presupuesto.
+    Partidas (con IA), análisis de costos unitarios, sub-partidas, insumos, metrados, modelo BIM y pie de presupuesto.
 
     [:octicons-arrow-right-24: Elaborar](elaborar/index.md)
 

@@ -87,8 +87,10 @@ nav:
       - Sugerir partidas con IA: elaborar/sugerir-partidas.md
       - Plantillas de estructura: elaborar/plantillas.md
       - Análisis de Costos Unitarios: elaborar/acu.md
+      - Sub-partidas: elaborar/subpartidas.md
       - Insumos: elaborar/insumos.md
       - Metrados: elaborar/metrados.md
+      - Modelo BIM: elaborar/bim.md
       - Especificaciones técnicas: elaborar/especificaciones.md
       - Memoria descriptiva: elaborar/memoria.md
       - Ubicación y mapa: elaborar/mapa.md
@@ -99,7 +101,7 @@ nav:
       - Cronograma valorizado: cronograma/valorizado.md
       - Adquisición de insumos: cronograma/adquisiciones.md
       - Curva S: cronograma/curva-s.md
-      - Exportar a MS Project: cronograma/ms-project.md
+      - MS Project: cronograma/ms-project.md
   - Control de obra:
       - Resumen: control-obra/index.md
       - Requerimientos: control-obra/requerimientos.md
@@ -113,6 +115,7 @@ nav:
       - Tipos de reporte: reportes/tipos.md
       - Exportar a Excel, Word y más: reportes/exportar.md
   - Tuxia (Inteligencia Artificial): tuxia.md
+  - Conexión con IA (MCP): mcp.md
   - Licencia: licencias.md
   - Respaldos y tus datos: respaldos.md
   - Preguntas frecuentes: faq.md

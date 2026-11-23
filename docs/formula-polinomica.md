@@ -28,6 +28,8 @@ Cuando un monomio agrupa varios índices, su índice de precio es el **promedio 
 
 El cuadro de composición sale también en los reportes PDF y Excel.
 
+Para cambiar el símbolo de un monomio, haz clic derecho sobre él y elige **Editar símbolo**.
+
 ## Varias fórmulas en una obra
 
 Una obra puede tener hasta **cuatro fórmulas** polinómicas (ocho si el contrato incluye obras de diversa naturaleza), subdividiendo el presupuesto en tantas partes como fórmulas. En IngePresupuestos esa subdivisión son los **subpresupuestos**: en «Fórmulas…» se crea cada fórmula y se marcan los subpresupuestos que cubre. Si no se marca ninguno, la fórmula cubre toda la obra.

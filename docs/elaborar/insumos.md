@@ -20,3 +20,9 @@ Desde la lista de insumos puedes **reemplazar** un recurso por otro en todo el p
 
 !!! note "Incluye los porcentajes"
     Los insumos de tipo porcentaje (como *Herramientas manuales %MO*) también aparecen aquí y se reparten proporcionalmente, para que el listado cuadre con el costo directo.
+
+## Unir unidades repetidas
+
+En **Catálogos → Catálogo de Insumos → Unidades…** ves las distintas formas de escribir una misma unidad (`M2`, `m2`, `m²`) y cómo quedarían. Marca las que quieras y pulsa **Unir las marcadas**.
+
+Solo cambia el texto: ningún precio ni cantidad se recalcula. Los presupuestos en revisión, aprobados o ejecutados no se tocan.

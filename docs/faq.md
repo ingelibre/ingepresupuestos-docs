@@ -36,6 +36,16 @@ Sí, todos. Los **13 reportes**, en **todos** los formatos —PDF, Excel, Word, 
 
 Para usar Tuxia con proveedores en la nube (Anthropic, OpenAI, Gemini, etc.) sí, usas tu propia clave. Pero puedes usar **Ollama** con un modelo local **gratis y offline**, sin ninguna clave.
 
+## ¿Olvidé mi contraseña?
+
+En la pantalla de ingreso pulsa **¿Olvidaste tu contraseña?** y escribe tu **código de recuperación**. No hace falta internet. Al usarlo, el programa te da un código nuevo: guárdalo fuera del equipo, porque solo se muestra una vez.
+
+El código se entrega al crear la cuenta. Las cuentas anteriores pueden crearlo al ingresar, cuando el programa lo ofrece, o en **Configuración → Usuarios → Código de recuperación**. Si no lo tienes, **No tengo código…** explica el camino.
+
+## ¿Puede un asistente de IA trabajar con mis presupuestos?
+
+Sí, si tú lo enciendes. Ver [Conexión con IA (MCP)](mcp.md).
+
 ## ¿Cómo recibo soporte?
 
 Por **WhatsApp** ([+51 998 839 090](https://wa.me/51998839090)) y correo ([ing.sumari@gmail.com](mailto:ing.sumari@gmail.com)), o desde el formulario de contacto dentro de la app.

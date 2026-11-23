@@ -24,6 +24,10 @@ Esta sección cubre todo el trabajo dentro de un proyecto: armar la estructura d
 
     Mano de obra, materiales y equipo de cada partida.
 
+-   :material-file-tree: **[Sub-partidas](subpartidas.md)**
+
+    Un mortero o un concreto, una vez, dentro de muchos análisis.
+
 -   :material-package-variant: **[Insumos](insumos.md)**
 
     Todos los recursos del proyecto, consolidados y con precio único.
@@ -31,6 +35,10 @@ Esta sección cubre todo el trabajo dentro de un proyecto: armar la estructura d
 -   :material-ruler-square: **[Metrados](metrados.md)**
 
     La planilla de sustento, incluido el acero por diámetro.
+
+-   :material-cube-outline: **[Modelo BIM](bim.md)**
+
+    Metrados desde un IFC o IngeTrazo, vinculados y actualizables.
 
 -   :material-text-box: **[Especificaciones técnicas](especificaciones.md)**
 

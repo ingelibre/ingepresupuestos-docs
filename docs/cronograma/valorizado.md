@@ -13,6 +13,9 @@ A partir de la programación del Gantt, cada partida se distribuye en los perío
 
 Al pie, los totales por período y el acumulado.
 
+!!! tip "Corte a fin de mes"
+    En el selector de período, **Mensual** cuenta 30 días desde el inicio y **Mensual (fin de mes)** corta el último día de cada mes, como las valorizaciones. La elección vale para el valorizado, las adquisiciones, la Curva S y sus reportes en ese proyecto.
+
 !!! tip "Tamaño de papel"
     Como esta tabla puede ser muy ancha (muchos meses), al exportarla puedes elegir el tamaño de papel para que entre cómoda.
 
