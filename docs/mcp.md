@@ -6,7 +6,7 @@ Es distinto de **[Tuxia](tuxia.md)**: Tuxia vive dentro del programa; aquí trab
 
 ## Encenderla y conectar
 
-1. Inicia sesión y abre **Configuración → Conexión con IA (MCP)**, o **Archivo → Conexión con IA (MCP)…** dentro de un proyecto.
+1. Inicia sesión y abre **Configuración → Conexión con IA (MCP)**, o **IA → Conexión con IA (MCP)…** dentro de un proyecto.
 2. Marca **Conexión encendida**.
 3. En **Conectar con**, elige tu programa: Claude Code, Claude Desktop, Codex, Gemini CLI, Cursor, VS Code u **Otro cliente**.
 4. Pulsa **Copiar** y pega el texto donde se indica. Ya viene preparado para tu instalación.
@@ -42,7 +42,7 @@ La opción se recuerda: se enciende al volver a iniciar sesión y se apaga al ce
 
 ## Deshacer
 
-**Archivo → Deshacer lo último de la IA** (o el botón de la ventana de conexión) devuelve el proyecto a como estaba antes del último cambio del asistente. Se guardan hasta **20 cambios**.
+**IA → Deshacer lo último de la IA** (o el botón de la ventana de conexión) devuelve el proyecto a como estaba antes del último cambio del asistente. Se guardan hasta **20 cambios**.
 
 !!! warning "Si editaste después"
     Deshacer también perdería lo que hiciste tú desde entonces. El programa avisa y solo continúa si lo confirmas.
