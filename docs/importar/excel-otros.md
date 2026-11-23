@@ -47,7 +47,7 @@ Para **mover un proyecto entre computadoras** o compartirlo con un colega que ta
 === "Exportar"
 
     1. Abre el proyecto.
-    2. **Archivo → Exportar (.db)…**.
+    2. **Archivo → Guardar copia (.db)…**.
     3. Guarda el archivo y compártelo.
 
 === "Importar"
