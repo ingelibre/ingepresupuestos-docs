@@ -48,7 +48,7 @@ Si usas el **asistente de IA**, tus consultas se procesan según las políticas 
 
 ## Si nos contactas
 
-Si nos escribes por el formulario de la web o por WhatsApp, recibimos los datos que tú nos proporciones (nombre, correo, mensaje) únicamente para responderte. No se usan para otra cosa.
+Si nos escribes por el formulario de la web o por correo, recibimos los datos que tú nos proporciones (nombre, correo, mensaje) únicamente para responderte. No se usan para otra cosa.
 
 ## Distribución por tiendas
 
