@@ -9,7 +9,7 @@ Esta política explica qué información trata **IngePresupuestos** (la "aplicac
 IngePresupuestos es desarrollado por **Ing. Marco Sumari** (Perú).
 
 - Web: [https://ingepresupuestos.com](https://ingepresupuestos.com)
-- Contacto: a través del formulario de [ingepresupuestos.com](https://ingepresupuestos.com) o WhatsApp **+51 998 839 090**.
+- Contacto: a través del formulario de [ingepresupuestos.com](https://ingepresupuestos.com) o al correo ing.sumari@gmail.com.
 
 ## Qué datos trata la aplicación
 
@@ -72,4 +72,4 @@ Podemos actualizar esta política. Publicaremos la versión vigente en esta pág
 
 ## Contacto
 
-¿Dudas sobre privacidad? Escríbenos desde [ingepresupuestos.com](https://ingepresupuestos.com) o por WhatsApp **+51 998 839 090**.
+¿Dudas sobre privacidad? Escríbenos desde [ingepresupuestos.com](https://ingepresupuestos.com) o a ing.sumari@gmail.com.

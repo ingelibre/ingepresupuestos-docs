@@ -48,4 +48,4 @@ Sí, si tú lo enciendes. Ver [Conexión con IA (MCP)](mcp.md).
 
 ## ¿Cómo recibo soporte?
 
-Por **WhatsApp** ([+51 998 839 090](https://wa.me/51998839090)) y correo ([ing.sumari@gmail.com](mailto:ing.sumari@gmail.com)), o desde el formulario de contacto dentro de la app.
+Por correo ([ing.sumari@gmail.com](mailto:ing.sumari@gmail.com)), en [GitHub](https://github.com/ingelibre/ingepresupuestos/issues) o desde el formulario de contacto dentro de la app.

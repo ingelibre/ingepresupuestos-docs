@@ -57,7 +57,6 @@ Aquí encontrarás, paso a paso y con capturas, cómo sacarle el máximo provech
 
 Si algo no queda claro o encuentras un problema, escríbenos:
 
-- :material-whatsapp: WhatsApp: [+51 998 839 090](https://wa.me/51998839090)
 - :material-email: Correo: [ing.sumari@gmail.com](mailto:ing.sumari@gmail.com)
 - :material-web: Sitio web: [ingepresupuestos.com](https://ingepresupuestos.com)
 - :material-github: Código fuente: [github.com/ingelibre/ingepresupuestos](https://github.com/ingelibre/ingepresupuestos)
