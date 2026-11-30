@@ -14,6 +14,10 @@ No es una fila del presupuesto: no tiene metrado propio ni aparece en el árbol 
 
 En la misma pestaña puedes **Editar…** (descripción y unidad) o **Eliminar**. Si la sub-partida está en uso, el programa te dice en qué análisis antes de borrarla.
 
+### Borrar las que nadie usa
+
+**Editar ▾ → Purgar sub-partidas no usadas…** lista las sub-partidas que no entran en ningún análisis del proyecto y, si confirmas, las borra. Las que están en uso no se tocan. **Ctrl+Z** lo deshace.
+
 !!! note "Los cambios se guardan al momento"
     Crear, editar o eliminar una sub-partida se graba en el acto, aunque después canceles la ventana.
 

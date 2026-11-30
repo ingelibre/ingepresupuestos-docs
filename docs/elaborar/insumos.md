@@ -18,11 +18,19 @@ Dentro de un proyecto, cada insumo debería tener **un único precio**. Si el mi
 
 Desde la lista de insumos puedes **reemplazar** un recurso por otro en todo el proyecto — útil cuando dos insumos eran en realidad el mismo o quieres sustituir un material.
 
+Para cambiarlo en **todos tus proyectos y en la biblioteca**, hazlo desde el catálogo de insumos. Ver **[Catálogos y base limpia](../catalogos.md#reemplazar-un-insumo-por-otro)**.
+
 !!! note "Incluye los porcentajes"
     Los insumos de tipo porcentaje (como *Herramientas manuales %MO*) también aparecen aquí y se reparten proporcionalmente, para que el listado cuadre con el costo directo.
 
+## Filtrar por tipo
+
+**Ctrl+1** muestra solo la mano de obra, **Ctrl+2** los materiales, **Ctrl+3** los equipos y **Ctrl+5** los subcontratos. **Ctrl+4** vuelve a mostrar todos.
+
 ## Unir unidades repetidas
 
-En **Catálogos → Catálogo de Insumos → Unidades…** ves las distintas formas de escribir una misma unidad (`M2`, `m2`, `m²`) y cómo quedarían. Marca las que quieras y pulsa **Unir las marcadas**.
+En **Catálogos → Catálogo de Insumos → Unidades…** pulsa **Unir repetidas (M2, m2, m²)…**. Ves las distintas formas de escribir una misma unidad y cómo quedarían. Marca las que quieras y pulsa **Unir las marcadas**.
 
 Solo cambia el texto: ningún precio ni cantidad se recalcula. Los presupuestos en revisión, aprobados o ejecutados no se tocan.
+
+La misma ventana **Unidades…** dice dónde se usa cada unidad y permite reemplazarla por otra o quitarla de la lista. Ver **[El gestor de unidades](../catalogos.md#el-gestor-de-unidades)**.

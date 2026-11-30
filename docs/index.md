@@ -51,6 +51,14 @@ Aquí encontrarás, paso a paso y con capturas, cómo sacarle el máximo provech
 
     [:octicons-arrow-right-24: Controlar la obra](control-obra/index.md)
 
+-   :material-puzzle: **Complementos**
+
+    ---
+
+    Países, reportes, temas y calculadoras que se instalan y se actualizan sin esperar a otra versión.
+
+    [:octicons-arrow-right-24: Ver complementos](complementos.md)
+
 </div>
 
 ## ¿Necesitas ayuda?

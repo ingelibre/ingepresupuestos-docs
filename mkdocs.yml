@@ -81,10 +81,12 @@ nav:
       - Resumen: elaborar/index.md
       - Estados del proyecto: elaborar/estados.md
       - Partidas y subpresupuestos: elaborar/partidas.md
+      - Atajos de teclado: elaborar/atajos.md
       - Sugerir partidas con IA: elaborar/sugerir-partidas.md
       - Plantillas de estructura: elaborar/plantillas.md
       - Análisis de Costos Unitarios: elaborar/acu.md
       - Sub-partidas: elaborar/subpartidas.md
+      - Cuadrillas con FSR (México): elaborar/cuadrillas.md
       - Insumos: elaborar/insumos.md
       - Metrados: elaborar/metrados.md
       - Modelo BIM: elaborar/bim.md
@@ -111,6 +113,8 @@ nav:
       - Centro de Reportes: reportes/index.md
       - Tipos de reporte: reportes/tipos.md
       - Exportar a Excel, Word y más: reportes/exportar.md
+  - Catálogos y base limpia: catalogos.md
+  - Complementos: complementos.md
   - Tuxia (Inteligencia Artificial): tuxia.md
   - Conexión con IA (MCP): mcp.md
   - Licencia: licencias.md

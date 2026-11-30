@@ -23,6 +23,9 @@ La IA **arma la estructura** —los capítulos, las sub-partidas y su orden, seg
 !!! note "Si la respuesta llega incompleta"
     Cuando el modelo corta su respuesta, se aprovechan las partidas recibidas y el programa avisa para que revises si falta algún capítulo. Si un modelo gasta todo el espacio en razonar, elige otro sin razonamiento en **Configuración → Inteligencia artificial**.
 
+!!! note "Si la IA no responde"
+    Si no tienes una clave configurada, el programa te avisa al momento, con los pasos para ponerla. Si la IA no contesta en unos minutos, la consulta se corta y el programa dice qué pasó. Con **Gemini**, si tu clave no tiene cuota en un modelo, el programa prueba otro y lo guarda.
+
 !!! tip "¿Sin conexión?"
     Las **plantillas locales** no necesitan internet ni clave de IA. Para la sugerencia con IA sí hace falta una clave configurada (ver **[Tuxia](../tuxia.md)**).
 

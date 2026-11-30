@@ -33,9 +33,13 @@ Algunos insumos se expresan como **porcentaje de la mano de obra** (por ejemplo,
 
 Si un mismo análisis —un mortero, un concreto— se repite en muchas partidas, créalo una vez y úsalo como una línea en las demás, con **+ Recurso → Sub-partidas**. Ver **[Sub-partidas](subpartidas.md)**.
 
+## Cuadrillas con FSR (México)
+
+En **+ Recurso → Cuadrillas (FSR)** creas categorías de mano de obra con su factor de salario real y cuadrillas que las combinan. Ver **[Cuadrillas con FSR](cuadrillas.md)**.
+
 ## Unidades
 
-Los campos de unidad tienen una **lista desplegable (▾)**; también puedes escribir cualquier otra. Para juntar formas distintas de una misma unidad (`M2`, `m2`, `m²`), ver [Insumos](insumos.md#unir-unidades-repetidas).
+Los campos de unidad tienen una **lista desplegable (▾)**; también puedes escribir cualquier otra. Para juntar formas distintas de una misma unidad (`M2`, `m2`, `m²`), ver [Insumos](insumos.md#unir-unidades-repetidas). Para reemplazar una unidad por otra en todo el catálogo, ver [El gestor de unidades](../catalogos.md#el-gestor-de-unidades).
 
 ## Guardar una partida en tu biblioteca
 

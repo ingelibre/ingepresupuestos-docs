@@ -32,7 +32,7 @@ avisos de copyright y de licencia, y dando acceso al código fuente.
 | Control de Obra: almacén, cuaderno, valorizaciones y sus reportes | ✓ |
 | Metrados (incluido acero) y fórmula polinómica | ✓ |
 | Importación de `.prs`, `.sqlite`, `.bak`, Excel e IFC | ✓ |
-| Los 13 reportes en **PDF** | ✓ |
+| Todos los reportes en **PDF** | ✓ |
 | Exportación editable: **Excel · Word · ODS · ODT · MS Project** | ✓ |
 | Tuxia (IA) con tu propia clave | ✓ |
 

@@ -44,13 +44,42 @@ El aviso se apaga con **No volver a avisar** o en **Configuración → Decimales
 
 ## Acciones comunes
 
+Las teclas son las del perfil de IngePresupuestos. Si elegiste otro perfil, mira **[Atajos de teclado](atajos.md)** o pulsa **F1**.
+
 | Quiero… | Cómo |
 |---------|------|
-| Agregar un título | Botón **Título** en la barra de herramientas. |
-| Agregar una partida | Botón **Partida**. |
-| Subir / bajar de nivel | Selecciona la fila y usa **Alt+←** / **Alt+→** (o los botones de mover). |
-| Reordenar | Arrastra la fila a su nueva posición. |
+| Agregar una partida | **Ins**, o el botón **Partida**. |
+| Agregar un título | **Ctrl+Ins** (al mismo nivel) o **Shift+Ins** (subtítulo dentro del título), o el botón **Título**. |
+| Subir / bajar de nivel | **Shift+Tab** / **Tab**, o **Alt+←** / **Alt+→**. |
+| Mover arriba / abajo | **Alt+↑** / **Alt+↓**. |
+| Llevar al principio o al final de su nivel | **Alt+Inicio** / **Alt+Fin**. |
+| Reordenar | Arrastra la fila. Si la sueltas sobre otra partida, queda a su lado, no dentro. |
 | Copiar partidas entre proyectos | **Ctrl+C** en un proyecto y **Ctrl+V** en otro (conserva ACU, metrados, acero y especificaciones). |
+| Mover un título con todo lo suyo | **Ctrl+X** sobre el título y **Ctrl+V** donde va. Se lleva todas sus partidas y, al pegar, los ítems se renumeran. |
+
+## El menú del árbol
+
+Con **clic derecho** sobre el árbol tienes, además de agregar, editar y copiar:
+
+- **Renumerar ítems** — vuelve a numerar el subpresupuesto que tienes a la vista, en el orden del árbol, y cierra los huecos.
+- **Esquema** — **Contraer hasta el nivel N** muestra solo las filas hasta ese nivel. También **Expandir todo** y **Expandir solo el título seleccionado**.
+- **Ordenar vista** — ordena lo que ves dentro de cada título **por parcial**, **alfabético** o **por metrado**. Solo cambia la vista: la numeración y el orden guardado no se tocan. Una franja arriba del árbol te lo recuerda; haz clic en ella para volver al **orden original**.
+- **Separador debajo** — una **línea simple**, **gruesa** o **doble** debajo de la fila (o de las filas seleccionadas). Se ve en pantalla y en el PDF del presupuesto.
+- **Multiplicar metrado por un factor…** — ver más abajo.
+
+## Multiplicar el metrado por un factor
+
+Sirve, por ejemplo, para pasar de un módulo a cuatro iguales, o para sumar un 10 % a un grupo de partidas.
+
+1. Selecciona las partidas, o un título (entran todas sus partidas).
+2. Clic derecho → **Multiplicar metrado por un factor…** (también en el botón **Editar ▾**).
+3. Escribe el factor y acepta.
+
+Las partidas con planilla de metrados reciben al final una fila **«Factor ×…»**, para que el sustento cuadre. Las que tienen planilla de acero no cambian. **Ctrl+Z** lo deshace de una vez.
+
+## El total de arriba
+
+El monto de la esquina superior se llama **Total con pie**: es el total del proyecto con todo el pie de presupuesto. Pasa el puntero por encima para ver qué incluye: el costo directo, cada línea activa del pie y el total.
 
 ## Subpresupuestos
 

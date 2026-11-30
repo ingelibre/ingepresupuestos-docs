@@ -30,6 +30,8 @@ $$
 
 Esto te permite sustentar, por ejemplo, el sueldo de un residente al 100% de participación durante todo el plazo, o un equipo al 50%.
 
+**+ Ítem**, **+ Grupo** y **Pegar** insertan la fila nueva justo **debajo de la fila seleccionada**. Sin selección, va al final. **Ins** en la tabla también agrega un ítem.
+
 Cada rubro puede llevarse de dos formas, con el selector **Con detalle / Monto manual**:
 
 - **Con detalle** — la tabla línea por línea de arriba.
@@ -45,6 +47,10 @@ En **Agregar línea**, el botón **Monto fijo** crea una línea con un importe q
 
 - En **Nombre del total final** escribe cómo se llama el total en tu proyecto, por ejemplo «Costo de inversión». Vacío, se usa *PRESUPUESTO TOTAL*. El nombre sale en la vista y en los reportes.
 - La estrella **☆ / ★** de un **Separador** lo destaca como total en la vista y en los reportes.
+
+## El total arriba del proyecto
+
+En la esquina superior del proyecto, **Total con pie** muestra el total con todo el pie. Pasa el puntero por encima para ver el costo directo, cada línea activa del pie y el total.
 
 ## Plantillas precargadas
 

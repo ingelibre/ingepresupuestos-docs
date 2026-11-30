@@ -23,6 +23,9 @@ Una de las mayores ventajas de IngePresupuestos es que **lee directamente los ar
 !!! tip "El pie de presupuesto"
     Al importar, los rubros del pie (gastos generales, utilidad, supervisión, etc.) se cargan **desactivados**. Actívalos según los necesite tu proyecto desde la pestaña **Pie de presupuesto**.
 
+!!! tip "Si vienes de otro programa"
+    Después de importar, puedes borrar los insumos y costos unitarios de ejemplo que trae IngePresupuestos y que no usas, con **Empezar con base limpia**. Y en **Configuración → Apariencia** puedes elegir un perfil de teclas parecido al que usabas. Ver **[Catálogos y base limpia](../catalogos.md#empezar-con-base-limpia)** y **[Atajos de teclado](../elaborar/atajos.md)**.
+
 ## Guías por formato
 
 <div class="grid cards" markdown>

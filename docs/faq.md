@@ -20,6 +20,12 @@ Sí, con **IngeConverter** (incluido gratis) conviertes copias `.bak`, `.bkf` y 
 
 Porque muchos códigos de origen son un **estilo de numeración** (numérico, letra, código propio…), no una jerarquía. IngePresupuestos los renumera limpio (01, 01.01…) para que el árbol quede bien anidado. El total y los análisis no cambian. Ver [Archivos .prs y Excel](importar/powercost.md).
 
+## Vengo de otro programa, ¿por dónde empiezo?
+
+1. **[Importa](importar/index.md)** tus presupuestos.
+2. Si no quieres los insumos y análisis de ejemplo, usa **[Empezar con base limpia](catalogos.md#empezar-con-base-limpia)**.
+3. En **Configuración → Apariencia**, elige un **[perfil de teclas](elaborar/atajos.md)** parecido al que usabas.
+
 ## ¿Cómo se instala en Windows?
 
 Descarga el `.exe`, doble clic, sigue el asistente. Si sale «Windows protegió tu PC», haz clic en **Más información → Ejecutar de todas formas**.
@@ -30,7 +36,7 @@ Descarga el `.AppImage`, dale permisos de ejecución (`chmod +x`) y haz doble cl
 
 ## ¿Los reportes son gratis?
 
-Sí, todos. Los **13 reportes**, en **todos** los formatos —PDF, Excel, Word, ODS, ODT y MS Project— y también los reportes de **Control de Obra**. IngePresupuestos es software libre bajo GPL-3.0: no hay funciones bloqueadas, período de prueba ni claves. Ver [Licencia](licencias.md).
+Sí, todos. **Todos los reportes**, en **todos** los formatos —PDF, Excel, Word, ODS, ODT y MS Project— y también los reportes de **Control de Obra**. IngePresupuestos es software libre bajo GPL-3.0: no hay funciones bloqueadas, período de prueba ni claves. Ver [Licencia](licencias.md).
 
 ## ¿Necesito una clave de API para la IA?
 
