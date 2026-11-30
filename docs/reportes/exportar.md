@@ -17,7 +17,7 @@ Cada reporte se puede exportar a varios formatos, manteniendo el **mismo diseño
 IngePresupuestos genera los **PDF, Excel y Word por sí solo**, sin necesidad de tener Microsoft Office ni MS Project instalados. Solo la exportación a **ODS / ODT** se apoya en LibreOffice, si lo tienes.
 
 !!! info "Todos los formatos, sin restricciones"
-    Los 13 reportes y **todos** los formatos de salida —PDF, Excel, Word, ODS, ODT y MS Project— están disponibles sin límites, igual que los reportes de **Control de Obra**. IngePresupuestos es [software libre](../licencias.md): no hay funciones que activar.
+    Todos los reportes y **todos** los formatos de salida —PDF, Excel, Word, ODS, ODT y MS Project— están disponibles sin límites, igual que los reportes de **Control de Obra**. IngePresupuestos es [software libre](../licencias.md): no hay funciones que activar.
 
 ## Mismo diseño en todos
 

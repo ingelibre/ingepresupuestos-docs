@@ -15,4 +15,4 @@ Para cada insumo y cada período verás:
 - **Cantidad** a adquirir en el período.
 - **Valorización** (el monto en S/).
 
-Y los totales por insumo y por período.
+Y los totales por insumo y por período. El período puede ser semanal, mensual o **mensual con corte a fin de mes** (ver [Cronograma valorizado](valorizado.md)). Las [sub-partidas](../elaborar/subpartidas.md) aparecen abiertas en sus insumos.

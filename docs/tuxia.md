@@ -66,5 +66,8 @@ Así tienes IA **gratis, sin clave y sin conexión a internet**. La calidad de l
 
 - Redactar los **Términos de Referencia** de los [requerimientos](control-obra/requerimientos.md).
 
+!!! tip "¿Usas Claude, Codex, Gemini u otro asistente?"
+    También puedes conectarlo a IngePresupuestos para que consulte y edite tus presupuestos. Ver **[Conexión con IA (MCP)](mcp.md)**.
+
 !!! note "Tus datos"
     Las consultas a Tuxia se envían al proveedor de IA que tú configures con tu clave. Si prefieres no enviar nada a la nube, usa **Ollama** en local.

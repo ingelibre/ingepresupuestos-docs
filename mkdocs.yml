@@ -64,9 +64,6 @@ extra:
     - icon: fontawesome/solid/globe
       link: https://ingepresupuestos.com
       name: Sitio web
-    - icon: fontawesome/brands/whatsapp
-      link: https://wa.me/51998839090
-      name: Soporte por WhatsApp
 
 nav:
   - Inicio: index.md
@@ -84,11 +81,15 @@ nav:
       - Resumen: elaborar/index.md
       - Estados del proyecto: elaborar/estados.md
       - Partidas y subpresupuestos: elaborar/partidas.md
+      - Atajos de teclado: elaborar/atajos.md
       - Sugerir partidas con IA: elaborar/sugerir-partidas.md
       - Plantillas de estructura: elaborar/plantillas.md
       - Análisis de Costos Unitarios: elaborar/acu.md
+      - Sub-partidas: elaborar/subpartidas.md
+      - Cuadrillas con FSR (México): elaborar/cuadrillas.md
       - Insumos: elaborar/insumos.md
       - Metrados: elaborar/metrados.md
+      - Modelo BIM: elaborar/bim.md
       - Especificaciones técnicas: elaborar/especificaciones.md
       - Memoria descriptiva: elaborar/memoria.md
       - Ubicación y mapa: elaborar/mapa.md
@@ -99,7 +100,7 @@ nav:
       - Cronograma valorizado: cronograma/valorizado.md
       - Adquisición de insumos: cronograma/adquisiciones.md
       - Curva S: cronograma/curva-s.md
-      - Exportar a MS Project: cronograma/ms-project.md
+      - MS Project: cronograma/ms-project.md
   - Control de obra:
       - Resumen: control-obra/index.md
       - Requerimientos: control-obra/requerimientos.md
@@ -112,7 +113,10 @@ nav:
       - Centro de Reportes: reportes/index.md
       - Tipos de reporte: reportes/tipos.md
       - Exportar a Excel, Word y más: reportes/exportar.md
+  - Catálogos y base limpia: catalogos.md
+  - Complementos: complementos.md
   - Tuxia (Inteligencia Artificial): tuxia.md
+  - Conexión con IA (MCP): mcp.md
   - Licencia: licencias.md
   - Respaldos y tus datos: respaldos.md
   - Preguntas frecuentes: faq.md

@@ -12,6 +12,10 @@ Esta sección cubre todo el trabajo dentro de un proyecto: armar la estructura d
 
     La estructura del presupuesto: componentes, títulos y partidas.
 
+-   :material-keyboard: **[Atajos de teclado](atajos.md)**
+
+    Arma el presupuesto con el teclado y elige el perfil de teclas.
+
 -   :material-robot-happy: **[Sugerir partidas con IA](sugerir-partidas.md)**
 
     La IA arma la estructura del presupuesto desde el nombre del proyecto.
@@ -24,6 +28,14 @@ Esta sección cubre todo el trabajo dentro de un proyecto: armar la estructura d
 
     Mano de obra, materiales y equipo de cada partida.
 
+-   :material-file-tree: **[Sub-partidas](subpartidas.md)**
+
+    Un mortero o un concreto, una vez, dentro de muchos análisis.
+
+-   :material-account-hard-hat: **[Cuadrillas con FSR (México)](cuadrillas.md)**
+
+    Categorías con su factor de salario real y cuadrillas que entran al ACU.
+
 -   :material-package-variant: **[Insumos](insumos.md)**
 
     Todos los recursos del proyecto, consolidados y con precio único.
@@ -31,6 +43,10 @@ Esta sección cubre todo el trabajo dentro de un proyecto: armar la estructura d
 -   :material-ruler-square: **[Metrados](metrados.md)**
 
     La planilla de sustento, incluido el acero por diámetro.
+
+-   :material-cube-outline: **[Modelo BIM](bim.md)**
+
+    Metrados desde un IFC o IngeTrazo, vinculados y actualizables.
 
 -   :material-text-box: **[Especificaciones técnicas](especificaciones.md)**
 

@@ -11,5 +11,7 @@ La **Curva S** representa el **avance acumulado** de la obra en el tiempo. Toma 
 
 Es una herramienta clave para el control de obra: durante la ejecución, comparas el avance real contra esta curva programada para ver si vas adelantado o atrasado.
 
+El período puede ser semanal, mensual o **mensual con corte a fin de mes** (ver [Cronograma valorizado](valorizado.md)).
+
 !!! note "Se calcula desde el cronograma valorizado"
     La Curva S se deriva del [cronograma valorizado](valorizado.md): es su acumulado. Si cambias la programación en el Gantt, la curva se actualiza.

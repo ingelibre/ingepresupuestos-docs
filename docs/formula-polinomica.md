@@ -28,11 +28,17 @@ Cuando un monomio agrupa varios índices, su índice de precio es el **promedio 
 
 El cuadro de composición sale también en los reportes PDF y Excel.
 
+Para cambiar el símbolo de un monomio, haz clic derecho sobre él y elige **Editar símbolo**.
+
 ## Varias fórmulas en una obra
 
 Una obra puede tener hasta **cuatro fórmulas** polinómicas (ocho si el contrato incluye obras de diversa naturaleza), subdividiendo el presupuesto en tantas partes como fórmulas. En IngePresupuestos esa subdivisión son los **subpresupuestos**: en «Fórmulas…» se crea cada fórmula y se marcan los subpresupuestos que cubre. Si no se marca ninguno, la fórmula cubre toda la obra.
 
 Cada fórmula calcula sobre su parte del presupuesto y reajusta las valorizaciones de esa parte con su propio coeficiente K.
+
+El reporte **Presupuesto por Fórmula Polinómica** muestra las partidas de cada fórmula con su subtotal y la incidencia de cada una en la obra. Ver **[Tipos de reporte](reportes/tipos.md#presupuesto-por-formula-polinomica)**.
+
+Con varias fórmulas, el **Excel** sale de la fórmula que tienes elegida.
 
 ## Validaciones del D.S. 011-79-VC
 
@@ -56,13 +62,19 @@ En enero de 2026 el INEI cambió el régimen (**RJ 016-2026-INEI**):
 |---|---|---|
 | Base | Julio 1992 = 100 | **Diciembre 2025 = 100** |
 | Áreas geográficas | 6 | **13** |
-| Índices | 68 | **77** (códigos 01 a 95) |
+| Índices | 68 | **77** (códigos 01 a 95) más el **47-1** |
 
 Las dos bases **conviven** en el programa y no se mezclan: un presupuesto anterior a diciembre de 2025 se reajusta con la serie vieja y uno posterior con la nueva. El selector **Base** de la vista de índices cambia entre ellas.
 
 Es importante porque **30 códigos cambiaron de significado**: el 21 era «Cemento Portland Tipo I» y ahora es «Cemento Portland e hidráulico», que absorbió los tipos II y V. Si el presupuesto base y el mes de reajuste caen en bases distintas, el programa no calcula K y lo explica: hace falta el factor de empalme oficial.
 
 El catálogo se **edita**: puedes dar de alta índices, renombrarlos y darlos de baja. Al importar el archivo oficial del INEI, los índices que aún no estén se dan de alta solos.
+
+### El índice 47-1
+
+La misma resolución creó el código **47-1, «Mano de obra de alta especialización (incluye leyes sociales)»**. Es el único código con guion y es un índice más: puedes asignarlo a un insumo, formar con él un monomio y reajustar con sus valores. No se confunde con el 47 de la mano de obra común. El programa trae sus valores de enero a octubre de 2026.
+
+Los operadores de equipo mediano y pesado, el electromecánico, el operario de alta especialización, el soldador homologado y el topógrafo están en el diccionario del INEI con el 47-1.
 
 ## El diccionario del INEI
 

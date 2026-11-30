@@ -23,7 +23,7 @@ Aquí encontrarás, paso a paso y con capturas, cómo sacarle el máximo provech
 
     ---
 
-    Trae tus presupuestos en `.prs`, `.sqlite`, `.bak` o Excel, modelos IFC o una base `.db`, y tus precios de insumos desde Excel.
+    Trae tus presupuestos en `.prs`, `.sqlite`, `.bak` o Excel, [modelos IFC](elaborar/bim.md) o una base `.db`, y tus precios de insumos desde Excel.
 
     [:octicons-arrow-right-24: Ver importadores](importar/index.md)
 
@@ -31,7 +31,7 @@ Aquí encontrarás, paso a paso y con capturas, cómo sacarle el máximo provech
 
     ---
 
-    Partidas (con IA), análisis de costos unitarios, insumos, metrados y pie de presupuesto.
+    Partidas (con IA), análisis de costos unitarios, sub-partidas, insumos, metrados, modelo BIM y pie de presupuesto.
 
     [:octicons-arrow-right-24: Elaborar](elaborar/index.md)
 
@@ -51,13 +51,20 @@ Aquí encontrarás, paso a paso y con capturas, cómo sacarle el máximo provech
 
     [:octicons-arrow-right-24: Controlar la obra](control-obra/index.md)
 
+-   :material-puzzle: **Complementos**
+
+    ---
+
+    Países, reportes, temas y calculadoras que se instalan y se actualizan sin esperar a otra versión.
+
+    [:octicons-arrow-right-24: Ver complementos](complementos.md)
+
 </div>
 
 ## ¿Necesitas ayuda?
 
 Si algo no queda claro o encuentras un problema, escríbenos:
 
-- :material-whatsapp: WhatsApp: [+51 998 839 090](https://wa.me/51998839090)
 - :material-email: Correo: [ing.sumari@gmail.com](mailto:ing.sumari@gmail.com)
 - :material-web: Sitio web: [ingepresupuestos.com](https://ingepresupuestos.com)
 - :material-github: Código fuente: [github.com/ingelibre/ingepresupuestos](https://github.com/ingelibre/ingepresupuestos)

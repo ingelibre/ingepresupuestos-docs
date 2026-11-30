@@ -17,6 +17,19 @@ Muchos programas de presupuestos exportan dos archivos: el **presupuesto** y el 
     - Los **insumos** consolidados, reutilizando el mismo recurso del catálogo (un solo «peón», un solo cemento, etc.).
     - El **monto total**, idéntico al del archivo original.
 
+## El Excel «Análisis de precios unitarios»
+
+Si tu programa exporta por separado el **Presupuesto**, el reporte **«Análisis de precios unitarios»** y los **Insumos**, elige los tres archivos juntos (`.xlsx` o `.xls`). Solo el presupuesto es obligatorio. Los análisis se emparejan con las partidas por ítem y descripción.
+
+Al terminar, el programa detalla lo que no pudo cuadrar:
+
+- Análisis que no cuadran con su costo unitario, o con el precio del presupuesto.
+- Partidas sin análisis, y análisis sin partida (esos no se importan).
+- Insumos sin precio en el archivo: quedan en 0.
+- Rendimientos de equipo distintos al de mano de obra (se usa el de mano de obra).
+
+Si no eliges el archivo de análisis, o no tiene ese formato, las partidas quedan con su precio pero con el ACU vacío, y el programa lo avisa.
+
 ## Sobre los códigos de partida
 
 Algunos programas numeran cada partida de varias formas (numérico, letra, número romano o un **código propio** de la entidad), e incluso saltan correlativos. Por eso sus códigos a veces se ven como `101.A`, `503.A3` o `500. A`.

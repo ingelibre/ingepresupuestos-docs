@@ -14,6 +14,12 @@ A la izquierda tienes la tabla de tareas (número, descripción, duración, inic
 - las partidas,
 - y el hito de **Fin**.
 
+## Contraer títulos
+
+Haz clic en la descripción de un título (**▾ / ▸**) para contraer o expandir lo que contiene. El botón **Niveles ▾** lo hace de una vez: **Mostrar todo** o **Hasta el nivel N**.
+
+Solo cambia lo que ves: ni las fechas ni los reportes ni la numeración **#**.
+
 ## Dependencias
 
 Defines qué tarea depende de cuál con la notación en español:

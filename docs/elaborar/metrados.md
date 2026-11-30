@@ -20,6 +20,10 @@ El **metrado total** de la partida es la suma de los parciales, y se traslada al
 !!! tip "Metrado manual vs. planilla"
     Puedes escribir el metrado directamente en el árbol de partidas **o** sustentarlo con la planilla. Si usas la planilla, el total manda. El formato de la Hoja de Metrados es el mismo del Presupuesto (títulos en colores, valores a 2 decimales).
 
+## Metrados desde un modelo
+
+Las filas de la planilla también pueden salir de un modelo IFC o de IngeTrazo y actualizarse con él. Si editas a mano una de esas filas, pasa a ser tuya y el modelo ya no la cambia. Ver **[Modelo BIM](bim.md)**.
+
 ## Acero de refuerzo
 
 Para partidas de acero hay una planilla especial donde defines el acero por **diámetro**:
