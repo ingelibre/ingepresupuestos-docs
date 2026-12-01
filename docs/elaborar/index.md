@@ -28,13 +28,25 @@ Esta sección cubre todo el trabajo dentro de un proyecto: armar la estructura d
 
     Mano de obra, materiales y equipo de cada partida.
 
+-   :material-library: **[Asignar un ACU de la biblioteca](asignar-acu.md)**
+
+    El análisis de tu biblioteca en una partida que ya existe, sin cambiarle el nombre.
+
+-   :material-link-variant: **[ACU vinculado](acu-vinculado.md)**
+
+    Varias partidas con el mismo análisis: editas una y cambian todas.
+
+-   :material-target: **[Ajustar a un importe](ajustar-importe.md)**
+
+    Lleva el presupuesto a un total y reparte la diferencia, con vista previa.
+
 -   :material-file-tree: **[Sub-partidas](subpartidas.md)**
 
     Un mortero o un concreto, una vez, dentro de muchos análisis.
 
--   :material-account-hard-hat: **[Cuadrillas con FSR (México)](cuadrillas.md)**
+-   :material-account-hard-hat: **[Cuadrillas con FSR (México y Argentina)](cuadrillas.md)**
 
-    Categorías con su factor de salario real y cuadrillas que entran al ACU.
+    Categorías con su factor de salario real —por las reglas de México o por cargas sociales en %— y cuadrillas que entran al ACU.
 
 -   :material-package-variant: **[Insumos](insumos.md)**
 

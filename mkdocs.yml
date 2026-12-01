@@ -85,8 +85,11 @@ nav:
       - Sugerir partidas con IA: elaborar/sugerir-partidas.md
       - Plantillas de estructura: elaborar/plantillas.md
       - Análisis de Costos Unitarios: elaborar/acu.md
+      - Asignar ACU de la biblioteca: elaborar/asignar-acu.md
+      - ACU vinculado: elaborar/acu-vinculado.md
+      - Ajustar a un importe: elaborar/ajustar-importe.md
       - Sub-partidas: elaborar/subpartidas.md
-      - Cuadrillas con FSR (México): elaborar/cuadrillas.md
+      - Cuadrillas con FSR (México y Argentina): elaborar/cuadrillas.md
       - Insumos: elaborar/insumos.md
       - Metrados: elaborar/metrados.md
       - Modelo BIM: elaborar/bim.md

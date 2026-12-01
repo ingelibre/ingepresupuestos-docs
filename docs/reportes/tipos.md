@@ -11,7 +11,7 @@ IngePresupuestos genera **múltiples tipos de reporte**, todos consistentes entr
 | **Desagregado del Pie** | El detalle de gastos generales y demás rubros. |
 | **Análisis de Costos (ACU)** | El análisis de costos unitarios de cada partida. |
 | **Hoja de Metrados** | La planilla de sustento de metrados. |
-| **Insumos** | La relación de insumos consolidada. |
+| **Insumos** | La relación de insumos consolidada. Si algún insumo tiene proveedor, termina con la sección **Insumos por Proveedor**. Ver [Insumos](../elaborar/insumos.md#proveedor-de-cada-insumo). |
 | **Insumos por Sub-presupuesto** | Los mismos insumos separados por subpresupuesto, cada uno con su resumen por tipo. Solo aparece si la obra tiene más de un subpresupuesto. |
 | **Especificaciones Técnicas** | Las especificaciones de cada partida. |
 | **Cronograma — Gantt** | El diagrama de Gantt. |

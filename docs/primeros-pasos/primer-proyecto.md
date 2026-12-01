@@ -16,6 +16,7 @@ Desde el **[panel principal](panel-principal.md)** puedes crear un proyecto nuev
     | **Plazo** | Duración de la obra en días. |
     | **Modalidad** | Contrata o Administración directa. |
     | **Moneda** | Soles por defecto. |
+    | **Administrador de la obra** | *(Opcional)* Quién administra la obra, si no es el cliente. Sirve para filtrar en Inicio. |
 
 3. *(Opcional)* Pulsa el botón de **ubicación en el mapa** para fijar el punto exacto de la obra. Esto captura las coordenadas en **UTM WGS84** y la altitud, que luego mejoran la memoria descriptiva y las especificaciones generadas con IA.
 

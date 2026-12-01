@@ -35,6 +35,14 @@ Haz clic en el **tag** de un portafolio para ver solo sus proyectos. Hay tambié
 !!! tip "Los portafolios son solo para organizarte"
     Agrupar proyectos no cambia su contenido ni sus cálculos: es únicamente una ayuda para encontrarlos y ordenarlos en el panel.
 
+## Filtrar por administrador de la obra
+
+En los datos de cada proyecto puedes escribir el **Administrador de la obra**: quién la administra, si no es el cliente. Lo llenas al crear el proyecto o después, desde **Editar ▾ → Datos del proyecto…** dentro del proyecto. Mientras escribes, el campo te sugiere los nombres que ya usaste, para que una tilde de más no parta el grupo en dos.
+
+En cuanto un proyecto tiene administrador, aparece en Inicio el filtro **Administrador de la obra**, junto al de **Estado**. Elige un nombre para ver solo sus obras, o **Sin administrador** para las que no lo tienen.
+
+Si no usas el campo, el filtro no aparece y el panel queda como siempre.
+
 ## El estado de cada proyecto
 
 Cada proyecto muestra su **estado** (En elaboración, En revisión, Aprobado, Ejecutado) como una etiqueta. El estado controla qué partes del proyecto se pueden editar. Lo explicamos en detalle en **[Estados del proyecto](../elaborar/estados.md)**.

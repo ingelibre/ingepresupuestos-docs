@@ -66,6 +66,9 @@ Con **clic derecho** sobre el árbol tienes, además de agregar, editar y copiar
 - **Ordenar vista** — ordena lo que ves dentro de cada título **por parcial**, **alfabético** o **por metrado**. Solo cambia la vista: la numeración y el orden guardado no se tocan. Una franja arriba del árbol te lo recuerda; haz clic en ella para volver al **orden original**.
 - **Separador debajo** — una **línea simple**, **gruesa** o **doble** debajo de la fila (o de las filas seleccionadas). Se ve en pantalla y en el PDF del presupuesto.
 - **Multiplicar metrado por un factor…** — ver más abajo.
+- **Ajustar a un importe…** — lleva el presupuesto a un total. Ver [Ajustar a un importe](ajustar-importe.md).
+- **Asignar ACU de la biblioteca…** — ver [Asignar un ACU de la biblioteca](asignar-acu.md).
+- **Vincular ACU…**, **Desvincular ACU** y **Duplicar con ACU vinculado** — ver [ACU vinculado](acu-vinculado.md).
 
 ## Multiplicar el metrado por un factor
 

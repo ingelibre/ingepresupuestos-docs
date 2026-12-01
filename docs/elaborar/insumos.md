@@ -27,6 +27,23 @@ Para cambiarlo en **todos tus proyectos y en la biblioteca**, hazlo desde el cat
 
 **Ctrl+1** muestra solo la mano de obra, **Ctrl+2** los materiales, **Ctrl+3** los equipos y **Ctrl+5** los subcontratos. **Ctrl+4** vuelve a mostrar todos.
 
+## Proveedor de cada insumo
+
+Cada insumo puede llevar su **Proveedor**: a quién se le compra. Sirve para separar las compras por proveedor.
+
+- En el proyecto: en la pestaña **Insumos**, haz doble clic en un insumo (en cualquier columna menos **Precio U.**) y escribe el **Proveedor** en la ventana **Editar insumo**. Como el resto de esa ventana, el proveedor se guarda en el catálogo global de insumos.
+- En el catálogo: **Catálogos → Catálogo de Insumos**, en **Nuevo insumo** o **Editar insumo**.
+
+El campo te sugiere los proveedores que ya escribiste.
+
+En cuanto algún insumo tiene proveedor, aparecen:
+
+- la columna **Proveedor** en la pestaña **Insumos** y en el catálogo;
+- el filtro **Todos los proveedores**, para ver solo los de uno, o **Sin proveedor**;
+- la sección **Insumos por Proveedor** al final del reporte **Insumos**, con el subtotal y el porcentaje de cada proveedor. Los insumos sin proveedor van al final, en «Sin proveedor».
+
+Si no usas el campo, las pantallas y los reportes quedan como siempre.
+
 ## Unir unidades repetidas
 
 En **Catálogos → Catálogo de Insumos → Unidades…** pulsa **Unir repetidas (M2, m2, m²)…**. Ves las distintas formas de escribir una misma unidad y cómo quedarían. Marca las que quieras y pulsa **Unir las marcadas**.

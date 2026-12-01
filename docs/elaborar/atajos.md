@@ -1,6 +1,8 @@
 # Atajos de teclado
 
-Puedes armar el presupuesto casi sin tocar el ratón. Las teclas del **árbol de partidas** dependen del **perfil de teclas** que elijas: el de IngePresupuestos y dos perfiles pensados para quienes vienen de otros programas.
+Puedes armar el presupuesto casi sin tocar el ratón. Las teclas del **árbol de partidas** dependen del **perfil de teclas** que elijas: el de IngePresupuestos, **Clásico A** y **Clásico B**. Los dos clásicos están pensados para quienes traen las manos hechas a otras teclas.
+
+Buscar con **Ctrl+B** y abrir los reportes con **F6** a **F11** funcionan con **cualquier perfil**.
 
 !!! tip "F1 te muestra las teclas"
     Dentro de un proyecto, pulsa **F1**. Se abre la ventana **Atajos de teclado** con todas las teclas del perfil activo, y su nombre arriba.
@@ -10,15 +12,17 @@ Puedes armar el presupuesto casi sin tocar el ratón. Las teclas del **árbol de
 ## Elegir el perfil
 
 1. Abre **Configuración → Apariencia**.
-2. En **Atajos de teclado del presupuesto**, elige el perfil.
+2. En **Atajos de teclado del presupuesto**, elige **IngePresupuestos**, **Clásico A** o **Clásico B**.
 
 El cambio vale al momento, también con un proyecto abierto. El menú del clic derecho del árbol muestra al lado de cada acción la tecla del perfil activo.
 
+Para ver todas las teclas sin abrir un proyecto, ve a **Configuración → Atajos de teclado**: muestra las generales y las del árbol con el perfil que elegiste en Apariencia, y se actualiza en cuanto lo cambias.
+
 ## Las teclas de cada perfil
 
-Los tres perfiles comparten lo básico: **Ins** agrega una partida, **Ctrl+D** duplica, **Supr** elimina y **Tab** / **Shift+Tab** bajan o suben de nivel. Cambian en lo demás:
+Los tres perfiles comparten lo básico: **Ins** agrega una partida, **Ctrl+D** duplica, **Supr** elimina, **Alt+Inicio** / **Alt+Fin** llevan la partida al principio o al final de su nivel y **Tab** / **Shift+Tab** bajan o suben de nivel. Cambian en lo demás:
 
-| Acción | IngePresupuestos | Perfil con teclas de función | Perfil con Ctrl+T |
+| Acción | IngePresupuestos | Clásico A | Clásico B |
 |---|---|---|---|
 | Agregar partida | Ins | Ins | Ins |
 | Agregar título (al mismo nivel) | Ctrl+Ins | Ctrl+Ins | Ctrl+T |
@@ -27,18 +31,25 @@ Los tres perfiles comparten lo básico: **Ins** agrega una partida, **Ctrl+D** d
 | Mover arriba / abajo | Alt+↑ / Alt+↓ | Alt+↑ / Alt+↓ | Ctrl+↑ / Ctrl+↓ |
 | Llevar al principio / al final de su nivel | Alt+Inicio / Alt+Fin | Alt+Inicio / Alt+Fin | Alt+Inicio / Alt+Fin |
 | Subir / bajar de nivel | Alt+← / Alt+→ y Shift+Tab / Tab | Shift+Tab / Tab | Ctrl+← / Ctrl+→ y Shift+Tab / Tab |
-| Buscar en el presupuesto | Ctrl+F | Ctrl+B o Ctrl+F | Ctrl+F |
 
-El **perfil con teclas de función** abre además los reportes directamente en el Centro de Reportes:
+## Buscar y reportes: en todos los perfiles
 
-| Tecla | Reporte |
+Con el foco en el árbol de partidas, estas teclas valen con cualquier perfil:
+
+| Tecla | Qué hace |
 |---|---|
-| F6 | Resumen Ejecutivo |
-| F7 | Presupuesto |
-| F8 | Análisis de Costos |
-| F9 | Insumos |
-| F10 | Insumos por Sub-presupuesto |
-| F11 | Desagregado del Pie de Presupuesto |
+| Ctrl+B | Buscar en el presupuesto (lo mismo que Ctrl+F) |
+| F6 | Reporte: Resumen Ejecutivo |
+| F7 | Reporte: Presupuesto |
+| F8 | Reporte: Análisis de Costos |
+| F9 | Reporte: Insumos |
+| F10 | Reporte: Insumos por Sub-presupuesto |
+| F11 | Reporte: Desagregado del Pie de Presupuesto |
+
+Las teclas F6 a F11 abren el reporte directamente en el Centro de Reportes.
+
+!!! note "Ctrl+B y la negrita"
+    **Ctrl+B** solo busca cuando estás en el árbol de partidas. En **Especificaciones** y en la **Memoria** sigue poniendo el texto en negrita.
 
 !!! note "Tab mientras escribes"
     Si estás editando una celda, **Tab** pasa a la celda siguiente, como siempre. Solo cambia de nivel cuando no hay ninguna celda en edición.
@@ -46,12 +57,13 @@ El **perfil con teclas de función** abre además los reportes directamente en e
 !!! note "Ctrl+Ins y Shift+Ins"
     En Windows y Linux esas dos teclas también son Copiar y Pegar. En el árbol de partidas se usan para agregar títulos: para copiar y pegar partidas usa **Ctrl+C** y **Ctrl+V**.
 
-## Teclas de todos los perfiles
+## Otras teclas de todos los perfiles
 
 | Tecla | Qué hace |
 |---|---|
 | F1 | Muestra los atajos |
 | F5 | Recalcula precios y totales |
+| Ctrl+F | Buscar en el presupuesto: lleva el cursor al buscador de arriba |
 | Ctrl+Z / Ctrl+Y | Deshacer / rehacer |
 | Ctrl+C / Ctrl+V / Ctrl+X | Copiar, pegar y cortar partidas (con todo lo que cuelga de un título) |
 | Ctrl+H | Buscar y reemplazar |
