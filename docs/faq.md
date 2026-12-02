@@ -14,7 +14,7 @@ Sí. El archivo `presupuestos.db` es **SQLite puro** — ábrelo con DB Browser,
 
 ## ¿Puedo importar copias de seguridad `.bak`?
 
-Sí, con **IngeConverter** (incluido gratis) conviertes copias `.bak`, `.bkf` y `.S2K`. También importas presupuestos exportados a Excel. Ver [Copias de seguridad .bak](importar/s10.md).
+Sí, con **IngeConverter** (incluido) conviertes copias `.bak`, `.bkf` y `.S2K`. También importas presupuestos exportados a Excel. Ver [Copias de seguridad .bak](importar/s10.md).
 
 ## Al importar, ¿por qué cambian los códigos de las partidas?
 
@@ -34,9 +34,9 @@ Descarga el `.exe`, doble clic, sigue el asistente. Si sale «Windows protegió 
 
 Descarga el `.AppImage`, dale permisos de ejecución (`chmod +x`) y haz doble clic. No requiere instalación.
 
-## ¿Los reportes son gratis?
+## ¿Hay reportes bloqueados?
 
-Sí, todos. **Todos los reportes**, en **todos** los formatos —PDF, Excel, Word, ODS, ODT y MS Project— y también los reportes de **Control de Obra**. IngePresupuestos es software libre bajo GPL-3.0: no hay funciones bloqueadas, período de prueba ni claves. Ver [Licencia](licencias.md).
+No, ninguno. **Todos los reportes**, en **todos** los formatos —PDF, Excel, Word, ODS, ODT y MS Project— y también los reportes de **Control de Obra**, están disponibles. IngePresupuestos es software libre bajo GPL-3.0: no hay funciones bloqueadas, período de prueba ni claves. Ver [Licencia](licencias.md).
 
 ## ¿Necesito una clave de API para la IA?
 

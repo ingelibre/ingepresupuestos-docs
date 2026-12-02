@@ -3,7 +3,7 @@
 IngePresupuestos es **software libre**. Se distribuye bajo la **GNU General
 Public License, versión 3 o posterior** (GPL-3.0-or-later).
 
-La aplicación **completa** es gratuita: no hay funciones bloqueadas, ni
+La aplicación **completa** es software libre: no hay funciones bloqueadas, ni
 período de prueba, ni claves de activación, ni registro de usuario. Tampoco
 hay una edición «pro» distinta de la que descargas.
 

@@ -6,7 +6,7 @@ Cada reporte se puede exportar a varios formatos, manteniendo el **mismo diseño
 
 | Formato | Para qué |
 |---------|----------|
-| **PDF** | Entrega final, impresión. *Gratis siempre.* |
+| **PDF** | Entrega final, impresión. *Siempre disponible.* |
 | **Excel (`.xlsx`)** | Editar cifras, cálculos propios. |
 | **Word (`.docx`)** | Editar textos, memoria, especificaciones. |
 | **ODS / ODT** | Formatos libres (LibreOffice), sin depender de Office. |

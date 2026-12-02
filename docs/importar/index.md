@@ -8,7 +8,7 @@ Una de las mayores ventajas de IngePresupuestos es que **lee directamente los ar
 |---------|-------|
 | `.prs` (Access) | Base nativa: presupuesto, ACU, insumos y metrados. |
 | `.sqlite` | Proyecto, biblioteca de costos e índices INEI. |
-| `.bak` / `.bkf` / `.S2K` | Copias de seguridad de SQL Server, a través de IngeConverter (incluido gratis). |
+| `.bak` / `.bkf` / `.S2K` | Copias de seguridad de SQL Server, a través de IngeConverter (incluido). |
 | `.xlsx` | Presupuesto + ACU exportados a Excel desde cualquier programa. |
 | `.ifc` | Modelos BIM de Revit, ArchiCAD, Tekla o IngeTrazo. Ver [Modelo BIM](../elaborar/bim.md). |
 | `.db` | Bases de IngePresupuestos, para mover proyectos entre PCs. |
