@@ -16,6 +16,9 @@ Al pie, los totales por período y el acumulado.
 !!! tip "Corte a fin de mes"
     En el selector de período, **Mensual** cuenta 30 días desde el inicio y **Mensual (fin de mes)** corta el último día de cada mes, como las valorizaciones. La elección vale para el valorizado, las adquisiciones, la Curva S y sus reportes en ese proyecto.
 
+!!! tip "Por días laborables"
+    Con la casilla **«Por días laborables»** el monto de cada partida se reparte solo entre sus días laborables (sin domingos ni feriados), igual que el cronograma cuenta la duración. Apagada, se reparte entre los días calendario de su barra. El **total no cambia**, solo cuánto cae en cada período. Vale para todos los cronogramas del proyecto y sus reportes.
+
 !!! tip "Tamaño de papel"
     Como esta tabla puede ser muy ancha (muchos meses), al exportarla puedes elegir el tamaño de papel para que entre cómoda.
 

@@ -25,8 +25,13 @@ El único dato que registras es el **metrado ejecutado del período**; todo lo d
 
 Cada valorización tiene un **período** (desde–hasta). Junto al selector verás el rango como un enlace **✏** para editarlo mientras la valorización esté **abierta**; al cambiarlo, el metrado del cuaderno se **vuelve a sincronizar** con las nuevas fechas.
 
+Dos valorizaciones **no pueden compartir días**: si el período que eliges se cruza con el de otra, el programa te avisa con cuál y no lo guarda. Así ningún avance se cuenta dos veces.
+
 !!! note "Abierta o cerrada"
     Una valorización **abierta** se puede editar; una **cerrada** queda fija. Solo puedes eliminar la **última** valorización mientras esté abierta.
+
+!!! info "El precio de una valorización cerrada no cambia"
+    Al **cerrar** una valorización se guarda el precio unitario de cada partida en ese momento. Si después cambias un precio en el presupuesto, la valorización cerrada **conserva su monto**, y el «Anterior» de las siguientes también. Si la **reabres**, vuelve a tomar el precio vigente.
 
 ## Reporte
 

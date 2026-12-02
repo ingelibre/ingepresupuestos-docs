@@ -38,6 +38,11 @@ Descarga siempre la última versión desde **[ingepresupuestos.com](https://inge
 
     3. Haz doble clic (o ejecútalo desde la terminal). No requiere instalación.
 
+    Funciona en Ubuntu 22.04 o posterior, Debian 12 y 13, Linux Mint 21 y 22, Fedora y en general cualquier distribución de 2022 en adelante.
+
+    !!! note "Si el AppImage no abría"
+        Las versiones 3.2.4 a 3.2.8 del AppImage se cerraban al arrancar en Debian, Ubuntu 24.04 y Linux Mint. Desde la **3.2.10** vuelve a abrir; descárgala de nuevo y encontrarás tus proyectos como los dejaste.
+
 === "Flatpak"
 
     Instala con un comando (o desde el enlace de un clic de la web):
@@ -49,6 +54,10 @@ Descarga siempre la última versión desde **[ingepresupuestos.com](https://inge
     Es la edición completa —incluye la exportación a ODT y ODS usando el
     LibreOffice de tu sistema— y se actualiza sola con el resto de tus
     aplicaciones Flatpak.
+
+## Pantallas pequeñas
+
+El programa cabe en una pantalla de **1366×768** aunque Windows esté con la escala al **125 %**: la barra lateral se desplaza, las columnas del presupuesto se ajustan y los títulos largos terminan en «…» (pasa el ratón por encima para leerlos completos).
 
 ## Actualizaciones
 
