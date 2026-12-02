@@ -27,7 +27,7 @@ A medida que avanzas, se bloquean más cosas:
 !!! info "¿Por qué este bloqueo progresivo?"
     La idea es que, una vez revisado y aprobado el presupuesto, no se modifiquen los precios por error — pero todavía puedas ajustar especificaciones o el cronograma mientras la obra no arranca. Cuando la obra ya está en ejecución, todo queda fijo.
 
-Lo bloqueado se ve **apagado**: los campos no se pueden escribir y los botones que lo modificarían (agregar, borrar, guardar, ajustar, la IA de especificaciones…) aparecen en gris. Esto vale para el árbol, el ACU, el pie de presupuesto, las especificaciones y la memoria descriptiva.
+Lo bloqueado se ve **apagado**: las tablas del presupuesto, el ACU y los metrados no dejan escribir, los campos del pie de presupuesto quedan de solo lectura, y en las especificaciones y la memoria descriptiva la barra de formato y los botones de IA y Guardar aparecen en gris, igual que «Ajustar a un importe». Los botones que siguen visibles, como «+ Partida», te muestran el aviso en vez de hacer el cambio.
 
 !!! note "Control de Obra"
     El **[Control de Obra](../control-obra/index.md)** funciona al revés: el cuaderno, las valorizaciones y demás registros solo se editan con el proyecto en **Ejecutado**. En los otros estados se pueden consultar, pero no modificar.
